@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS osnove | Web Učenje</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#sadrzaj">Preskoči navigaciju</a>
+<header class="topbar">
+  <button class="menu-btn" id="menuBtn" aria-label="Otvori navigaciju">☰</button>
+  <a class="brand" href="index.html"><span class="brand-mark">&lt;/&gt;</span><span>Web Učenje</span></a>
+  <button class="theme-btn" id="themeBtn" type="button">🌙 Tamni način</button>
+</header>
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar-head">
+    <img src="assets/logo.svg" alt="Logo Web Učenje" width="54" height="54">
+    <div><strong>Web Učenje</strong><small>HTML & CSS vodič</small></div>
+  </div>
+  <nav class="nav" aria-label="Glavna navigacija">
+    <a href="index.html" class="nav-link " >Početna</a>
+<a href="html-osnove.html" class="nav-link " >HTML osnove</a>
+<a href="html-elementi.html" class="nav-link " >HTML elementi</a>
+<a href="css-osnove.html" class="nav-link active" aria-current="page">CSS osnove</a>
+<a href="css-layout.html" class="nav-link " >CSS layout</a>
+<a href="primjeri.html" class="nav-link " >Primjeri</a>
+<a href="mini-projekt.html" class="nav-link " >Mini projekt</a>
+<a href="o-meni.html" class="nav-link " >O projektu</a>
+  </nav>
+  <div class="sidebar-note">Završni rad: edukativna web stranica</div>
+</aside>
+<main class="content" id="sadrzaj">
+  <section class="hero compact">
+    <p class="eyebrow">Edukativna web stranica</p>
+    <h1>CSS osnove</h1>
+    <p>Selektori, boje, tipografija, klase i box model.</p>
+  </section>
+
+<section class="card"><h2>Što je CSS?</h2><p>CSS je jezik za oblikovanje web stranice. Pomoću njega određujemo boje, fontove, razmake, obrube i raspored elemenata.</p><div class="tip">CSS odgovara na pitanje: <strong>kako stranica izgleda?</strong></div></section>
+<section class="card lesson"><div><h2>CSS pravilo</h2><p>CSS pravilo ima selektor i deklaracije. Selektor odabire element, a deklaracije određuju izgled.</p><pre><code>p {
+  color: green;
+  font-size: 18px;
+}</code></pre></div><div class="result"><p style="color:green;font-size:18px;">Ovaj tekst je zelen i veći.</p></div></section>
+<section class="card lesson"><div><h2>Klase</h2><p>Klase se koriste kada želimo stil primijeniti na više elemenata.</p><pre><code>.poruka {
+  background: #e8f7ef;
+  padding: 16px;
+  border-left: 5px solid green;
+}</code></pre></div><div class="result"><div class="tip">Ovo je stilizirana poruka.</div></div></section>
+<section class="card lesson"><div><h2>Box model</h2><p>Svaki HTML element možemo zamisliti kao kutiju: sadržaj, padding, border i margin.</p><pre><code>.kartica {
+  margin: 20px;
+  padding: 20px;
+  border: 1px solid #ddd;
+}</code></pre></div><div><img src="assets/box-model.svg" alt="Prikaz CSS box modela" style="max-width:100%;border-radius:14px"></div></section>
+<section class="card"><h2>Česte greške</h2><ul><li>Zaboravljen zarez ili točka-zarez u CSS-u.</li><li>Pogrešno napisana klasa u HTML-u ili CSS-u.</li><li>Premali kontrast boja između teksta i pozadine.</li></ul></section>
+
+</main>
+<script src="script.js"></script>
+</body>
+</html>

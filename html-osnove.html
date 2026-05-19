@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML osnove | Web Učenje</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#sadrzaj">Preskoči navigaciju</a>
+<header class="topbar">
+  <button class="menu-btn" id="menuBtn" aria-label="Otvori navigaciju">☰</button>
+  <a class="brand" href="index.html"><span class="brand-mark">&lt;/&gt;</span><span>Web Učenje</span></a>
+  <button class="theme-btn" id="themeBtn" type="button">🌙 Tamni način</button>
+</header>
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar-head">
+    <img src="assets/logo.svg" alt="Logo Web Učenje" width="54" height="54">
+    <div><strong>Web Učenje</strong><small>HTML & CSS vodič</small></div>
+  </div>
+  <nav class="nav" aria-label="Glavna navigacija">
+    <a href="index.html" class="nav-link " >Početna</a>
+<a href="html-osnove.html" class="nav-link active" aria-current="page">HTML osnove</a>
+<a href="html-elementi.html" class="nav-link " >HTML elementi</a>
+<a href="css-osnove.html" class="nav-link " >CSS osnove</a>
+<a href="css-layout.html" class="nav-link " >CSS layout</a>
+<a href="primjeri.html" class="nav-link " >Primjeri</a>
+<a href="mini-projekt.html" class="nav-link " >Mini projekt</a>
+<a href="o-meni.html" class="nav-link " >O projektu</a>
+  </nav>
+  <div class="sidebar-note">Završni rad: edukativna web stranica</div>
+</aside>
+<main class="content" id="sadrzaj">
+  <section class="hero compact">
+    <p class="eyebrow">Edukativna web stranica</p>
+    <h1>HTML osnove</h1>
+    <p>Osnovna struktura HTML dokumenta, naslovi, odlomci i liste.</p>
+  </section>
+
+<section class="card"><h2>Što je HTML?</h2><p>HTML je označni jezik koji opisuje strukturu web stranice. Preglednik čita HTML oznake i prema njima prikazuje tekst, slike, poveznice i ostale elemente.</p><div class="tip">HTML odgovara na pitanje: <strong>što se nalazi na stranici?</strong></div></section>
+<section class="card lesson"><div><h2>Osnovna struktura dokumenta</h2><p>Svaka HTML stranica započinje deklaracijom i osnovnim elementima <code>html</code>, <code>head</code> i <code>body</code>.</p><div class="code-title">Kod</div><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="hr"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;title&gt;Moja stranica&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Pozdrav!&lt;/h1&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre></div><div><h3>Objašnjenje</h3><p><code>head</code> sadrži podatke o dokumentu, dok <code>body</code> sadrži sve što korisnik vidi na stranici.</p><div class="result"><h1>Pozdrav!</h1></div></div></section>
+<section class="card lesson"><div><h2>Naslovi i odlomci</h2><p>Naslovi se pišu oznakama <code>h1</code> do <code>h6</code>, a odlomci oznakom <code>p</code>.</p><pre><code>&lt;h1&gt;Glavni naslov&lt;/h1&gt;
+&lt;p&gt;Ovo je odlomak teksta.&lt;/p&gt;</code></pre></div><div class="result"><h1>Glavni naslov</h1><p>Ovo je odlomak teksta.</p></div></section>
+<section class="card lesson"><div><h2>Liste</h2><p>Liste omogućuju pregledno prikazivanje više stavki.</p><pre><code>&lt;ul&gt;
+  &lt;li&gt;HTML&lt;/li&gt;
+  &lt;li&gt;CSS&lt;/li&gt;
+&lt;/ul&gt;</code></pre></div><div class="result"><ul><li>HTML</li><li>CSS</li></ul></div></section>
+<section class="card"><h2>Zadatak za vježbu</h2><p>Napravi HTML dokument koji ima jedan glavni naslov, dva odlomka i listu s tri stavke o stvarima koje želiš naučiti.</p></section>
+
+</main>
+<script src="script.js"></script>
+</body>
+</html>

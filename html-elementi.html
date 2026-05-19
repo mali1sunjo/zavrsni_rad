@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML elementi | Web Učenje</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#sadrzaj">Preskoči navigaciju</a>
+<header class="topbar">
+  <button class="menu-btn" id="menuBtn" aria-label="Otvori navigaciju">☰</button>
+  <a class="brand" href="index.html"><span class="brand-mark">&lt;/&gt;</span><span>Web Učenje</span></a>
+  <button class="theme-btn" id="themeBtn" type="button">🌙 Tamni način</button>
+</header>
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar-head">
+    <img src="assets/logo.svg" alt="Logo Web Učenje" width="54" height="54">
+    <div><strong>Web Učenje</strong><small>HTML & CSS vodič</small></div>
+  </div>
+  <nav class="nav" aria-label="Glavna navigacija">
+    <a href="index.html" class="nav-link " >Početna</a>
+<a href="html-osnove.html" class="nav-link " >HTML osnove</a>
+<a href="html-elementi.html" class="nav-link active" aria-current="page">HTML elementi</a>
+<a href="css-osnove.html" class="nav-link " >CSS osnove</a>
+<a href="css-layout.html" class="nav-link " >CSS layout</a>
+<a href="primjeri.html" class="nav-link " >Primjeri</a>
+<a href="mini-projekt.html" class="nav-link " >Mini projekt</a>
+<a href="o-meni.html" class="nav-link " >O projektu</a>
+  </nav>
+  <div class="sidebar-note">Završni rad: edukativna web stranica</div>
+</aside>
+<main class="content" id="sadrzaj">
+  <section class="hero compact">
+    <p class="eyebrow">Edukativna web stranica</p>
+    <h1>HTML elementi</h1>
+    <p>Važni HTML elementi koji se koriste u stvarnim web projektima.</p>
+  </section>
+
+<section class="card"><h2>Semantički HTML</h2><p>Semantički elementi imaju jasno značenje. Umjesto da sve bude u običnim <code>div</code> elementima, bolje je koristiti elemente koji opisuju svoju ulogu.</p><table class="table"><tr><th>Element</th><th>Uloga</th></tr><tr><td>header</td><td>zaglavlje stranice ili sekcije</td></tr><tr><td>nav</td><td>navigacija</td></tr><tr><td>main</td><td>glavni sadržaj</td></tr><tr><td>section</td><td>tematska cjelina</td></tr><tr><td>footer</td><td>podnožje</td></tr></table></section>
+<section class="card lesson"><div><h2>Poveznice i slike</h2><p>Poveznice vode korisnika na druge stranice, a slike dodaju vizualni sadržaj.</p><pre><code>&lt;a href="css-osnove.html"&gt;Uči CSS&lt;/a&gt;
+&lt;img src="assets/logo.svg" alt="Logo"&gt;</code></pre></div><div class="result"><a href="css-osnove.html">Uči CSS</a><br><img src="assets/logo.svg" alt="Logo" width="80"></div></section>
+<section class="card lesson"><div><h2>Tablice</h2><p>Tablice služe za prikaz podataka u redovima i stupcima.</p><pre><code>&lt;table&gt;
+  &lt;tr&gt;&lt;th&gt;Tehnologija&lt;/th&gt;&lt;th&gt;Uloga&lt;/th&gt;&lt;/tr&gt;
+  &lt;tr&gt;&lt;td&gt;HTML&lt;/td&gt;&lt;td&gt;Struktura&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;</code></pre></div><div class="result"><table class="table"><tr><th>Tehnologija</th><th>Uloga</th></tr><tr><td>HTML</td><td>Struktura</td></tr></table></div></section>
+<section class="card lesson"><div><h2>Forme</h2><p>Forme omogućuju unos podataka. Važno je koristiti <code>label</code> jer pomaže pristupačnosti.</p><pre><code>&lt;label for="ime"&gt;Ime:&lt;/label&gt;
+&lt;input id="ime" type="text"&gt;
+&lt;button&gt;Pošalji&lt;/button&gt;</code></pre></div><div class="result"><label for="imeDemo">Ime:</label> <input id="imeDemo" type="text" placeholder="Upiši ime"> <button>Pošalji</button></div></section>
+
+</main>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini projekt | Web Učenje</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#sadrzaj">Preskoči navigaciju</a>
+<header class="topbar">
+  <button class="menu-btn" id="menuBtn" aria-label="Otvori navigaciju">☰</button>
+  <a class="brand" href="index.html"><span class="brand-mark">&lt;/&gt;</span><span>Web Učenje</span></a>
+  <button class="theme-btn" id="themeBtn" type="button">🌙 Tamni način</button>
+</header>
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar-head">
+    <img src="assets/logo.svg" alt="Logo Web Učenje" width="54" height="54">
+    <div><strong>Web Učenje</strong><small>HTML & CSS vodič</small></div>
+  </div>
+  <nav class="nav" aria-label="Glavna navigacija">
+    <a href="index.html" class="nav-link " >Početna</a>
+<a href="html-osnove.html" class="nav-link " >HTML osnove</a>
+<a href="html-elementi.html" class="nav-link " >HTML elementi</a>
+<a href="css-osnove.html" class="nav-link " >CSS osnove</a>
+<a href="css-layout.html" class="nav-link " >CSS layout</a>
+<a href="primjeri.html" class="nav-link " >Primjeri</a>
+<a href="mini-projekt.html" class="nav-link active" aria-current="page">Mini projekt</a>
+<a href="o-meni.html" class="nav-link " >O projektu</a>
+  </nav>
+  <div class="sidebar-note">Završni rad: edukativna web stranica</div>
+</aside>
+<main class="content" id="sadrzaj">
+  <section class="hero compact">
+    <p class="eyebrow">Edukativna web stranica</p>
+    <h1>Mini projekt</h1>
+    <p>Primjena naučenog kroz izradu male portfolio stranice.</p>
+  </section>
+
+<section class="card"><h2>Mini projekt: osobna portfolio stranica</h2><p>U ovom dijelu korisnik vidi kako spojiti HTML i CSS u jednu manju web stranicu.</p></section>
+<section class="card"><h2>1. Struktura</h2><pre><code>&lt;header&gt;
+  &lt;h1&gt;Ante Dominković&lt;/h1&gt;
+  &lt;p&gt;Učenik i početnik u web razvoju&lt;/p&gt;
+&lt;/header&gt;
+&lt;main&gt;
+  &lt;section&gt;&lt;h2&gt;O meni&lt;/h2&gt;&lt;/section&gt;
+  &lt;section&gt;&lt;h2&gt;Vještine&lt;/h2&gt;&lt;/section&gt;
+&lt;/main&gt;</code></pre></section>
+<section class="card"><h2>2. Stil</h2><pre><code>header {
+  background: #04aa6d;
+  color: white;
+  padding: 40px;
+  text-align: center;
+}
+section {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px;
+}</code></pre></section>
+<section class="card"><h2>3. Što korisnik nauči?</h2><ul><li>kako organizirati stranicu u cjeline,</li><li>kako koristiti zajednički CSS,</li><li>kako napraviti jednostavan, ali uredan dizajn,</li><li>kako testirati prikaz na različitim uređajima.</li></ul></section>
+
+</main>
+<script src="script.js"></script>
+</body>
+</html>

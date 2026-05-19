@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Primjeri | Web Učenje</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#sadrzaj">Preskoči navigaciju</a>
+<header class="topbar">
+  <button class="menu-btn" id="menuBtn" aria-label="Otvori navigaciju">☰</button>
+  <a class="brand" href="index.html"><span class="brand-mark">&lt;/&gt;</span><span>Web Učenje</span></a>
+  <button class="theme-btn" id="themeBtn" type="button">🌙 Tamni način</button>
+</header>
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar-head">
+    <img src="assets/logo.svg" alt="Logo Web Učenje" width="54" height="54">
+    <div><strong>Web Učenje</strong><small>HTML & CSS vodič</small></div>
+  </div>
+  <nav class="nav" aria-label="Glavna navigacija">
+    <a href="index.html" class="nav-link " >Početna</a>
+<a href="html-osnove.html" class="nav-link " >HTML osnove</a>
+<a href="html-elementi.html" class="nav-link " >HTML elementi</a>
+<a href="css-osnove.html" class="nav-link " >CSS osnove</a>
+<a href="css-layout.html" class="nav-link " >CSS layout</a>
+<a href="primjeri.html" class="nav-link active" aria-current="page">Primjeri</a>
+<a href="mini-projekt.html" class="nav-link " >Mini projekt</a>
+<a href="o-meni.html" class="nav-link " >O projektu</a>
+  </nav>
+  <div class="sidebar-note">Završni rad: edukativna web stranica</div>
+</aside>
+<main class="content" id="sadrzaj">
+  <section class="hero compact">
+    <p class="eyebrow">Edukativna web stranica</p>
+    <h1>Primjeri</h1>
+    <p>Gotovi primjeri, male komponente i interaktivni editor.</p>
+  </section>
+
+<section class="card"><h2>Gotove komponente</h2><p>Ovdje su mali primjeri koji pokazuju kako se HTML i CSS mogu kombinirati u korisne dijelove stranice.</p></section>
+<section class="grid two"><article class="card"><h3>Kartica</h3><pre><code>&lt;div class="card"&gt;
+  &lt;h3&gt;Naslov&lt;/h3&gt;
+  &lt;p&gt;Tekst kartice&lt;/p&gt;
+&lt;/div&gt;</code></pre></article><article class="card"><h3>Gumb</h3><pre><code>&lt;a class="btn" href="#"&gt;Klikni&lt;/a&gt;</code></pre><a class="btn" href="#">Klikni</a></article></section>
+<section class="card"><h2>Try it yourself editor</h2><p>Upiši HTML i CSS te klikni “Pokreni”. Rezultat se prikazuje desno kao mali preglednik.</p><div class="editor"><div><label><strong>HTML</strong></label><textarea id="htmlCode">&lt;h1&gt;Moja stranica&lt;/h1&gt;
+&lt;p&gt;Učim HTML i CSS.&lt;/p&gt;
+&lt;button&gt;Klikni me&lt;/button&gt;</textarea><label><strong>CSS</strong></label><textarea id="cssCode">body { font-family: Arial; padding: 20px; }
+h1 { color: #04aa6d; }
+button { background: #04aa6d; color: white; padding: 10px; border: 0; border-radius: 8px; }</textarea><p><button class="btn" onclick="runEditor()">Pokreni</button></p></div><div><strong>Rezultat</strong><iframe class="preview" id="previewFrame" title="Pregled rezultata"></iframe></div></div></section>
+
+</main>
+<script src="script.js"></script>
+</body>
+</html>

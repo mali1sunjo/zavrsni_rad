@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Početna stranica | Web Učenje</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#sadrzaj">Preskoči navigaciju</a>
+<header class="topbar">
+  <button class="menu-btn" id="menuBtn" aria-label="Otvori navigaciju">☰</button>
+  <a class="brand" href="index.html"><span class="brand-mark">&lt;/&gt;</span><span>Web Učenje</span></a>
+  <button class="theme-btn" id="themeBtn" type="button">🌙 Tamni način</button>
+</header>
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar-head">
+    <img src="assets/logo.svg" alt="Logo Web Učenje" width="54" height="54">
+    <div><strong>Web Učenje</strong><small>HTML & CSS vodič</small></div>
+  </div>
+  <nav class="nav" aria-label="Glavna navigacija">
+    <a href="index.html" class="nav-link active" aria-current="page">Početna</a>
+<a href="html-osnove.html" class="nav-link " >HTML osnove</a>
+<a href="html-elementi.html" class="nav-link " >HTML elementi</a>
+<a href="css-osnove.html" class="nav-link " >CSS osnove</a>
+<a href="css-layout.html" class="nav-link " >CSS layout</a>
+<a href="primjeri.html" class="nav-link " >Primjeri</a>
+<a href="mini-projekt.html" class="nav-link " >Mini projekt</a>
+<a href="o-meni.html" class="nav-link " >O projektu</a>
+  </nav>
+  <div class="sidebar-note">Završni rad: edukativna web stranica</div>
+</aside>
+<main class="content" id="sadrzaj">
+  <section class="hero compact">
+    <p class="eyebrow">Edukativna web stranica</p>
+    <h1>Početna stranica</h1>
+    <p>Uvod u projekt, cilj web stranice i način korištenja edukativnog sadržaja.</p>
+  </section>
+
+<section class="hero home">
+  <div>
+    <p class="eyebrow">Završni rad</p>
+    <h1>Izrada edukativne web stranice – Osnove HTML-a i CSS-a</h1>
+    <p class="lead">Ova web stranica zamišljena je kao mali online tečaj. Korisnik kroz objašnjenja, primjere koda i prikaz rezultata uči osnovne pojmove web razvoja.</p>
+    <p><a class="btn" href="html-osnove.html">Započni učenje</a> <a class="btn secondary" href="primjeri.html">Isprobaj primjere</a></p>
+  </div>
+  <img src="assets/hero-web.svg" alt="Ilustracija web stranice i koda">
+</section>
+<section class="grid">
+  <article class="card"><h2>HTML</h2><p>HTML definira strukturu web stranice: naslove, odlomke, slike, linkove, tablice i forme.</p></article>
+  <article class="card"><h2>CSS</h2><p>CSS određuje izgled: boje, fontove, razmake, raspored elemenata i responzivnost.</p></article>
+  <article class="card"><h2>Primjeri</h2><p>Svaka lekcija sadrži kod i rezultat kako bi korisnik odmah povezao teoriju s praksom.</p></article>
+</section>
+<section class="card"><h2>Cilj stranice</h2><p>Cilj je početniku objasniti kako se izrađuje web stranica od osnovne HTML strukture do uređenog i responzivnog dizajna. Stranica je napravljena po uzoru na edukativne portale poput W3Schools, ali s originalnim sadržajem, vlastitim dizajnom i objašnjenjima na hrvatskom jeziku.</p></section>
+<section class="card"><h2>Kako koristiti stranicu?</h2><ol><li>Kreni od HTML osnova.</li><li>Nastavi na HTML elemente i nauči čemu služe.</li><li>Pređi na CSS i oblikovanje.</li><li>Na stranici Primjeri isprobaj live editor.</li><li>Na kraju pogledaj mini projekt.</li></ol></section>
+
+</main>
+<script src="script.js"></script>
+</body>
+</html>

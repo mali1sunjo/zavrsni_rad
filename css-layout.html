@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS layout | Web Učenje</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#sadrzaj">Preskoči navigaciju</a>
+<header class="topbar">
+  <button class="menu-btn" id="menuBtn" aria-label="Otvori navigaciju">☰</button>
+  <a class="brand" href="index.html"><span class="brand-mark">&lt;/&gt;</span><span>Web Učenje</span></a>
+  <button class="theme-btn" id="themeBtn" type="button">🌙 Tamni način</button>
+</header>
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar-head">
+    <img src="assets/logo.svg" alt="Logo Web Učenje" width="54" height="54">
+    <div><strong>Web Učenje</strong><small>HTML & CSS vodič</small></div>
+  </div>
+  <nav class="nav" aria-label="Glavna navigacija">
+    <a href="index.html" class="nav-link " >Početna</a>
+<a href="html-osnove.html" class="nav-link " >HTML osnove</a>
+<a href="html-elementi.html" class="nav-link " >HTML elementi</a>
+<a href="css-osnove.html" class="nav-link " >CSS osnove</a>
+<a href="css-layout.html" class="nav-link active" aria-current="page">CSS layout</a>
+<a href="primjeri.html" class="nav-link " >Primjeri</a>
+<a href="mini-projekt.html" class="nav-link " >Mini projekt</a>
+<a href="o-meni.html" class="nav-link " >O projektu</a>
+  </nav>
+  <div class="sidebar-note">Završni rad: edukativna web stranica</div>
+</aside>
+<main class="content" id="sadrzaj">
+  <section class="hero compact">
+    <p class="eyebrow">Edukativna web stranica</p>
+    <h1>CSS layout</h1>
+    <p>Flexbox, Grid i responzivni dizajn za moderne web stranice.</p>
+  </section>
+
+<section class="card"><h2>Zašto je layout važan?</h2><p>Layout određuje raspored elemenata na stranici. Dobar layout čini sadržaj preglednim i lakim za korištenje.</p></section>
+<section class="card lesson"><div><h2>Flexbox</h2><p>Flexbox je odličan za raspored elemenata u jednom smjeru: red ili stupac.</p><pre><code>.container {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}</code></pre></div><div class="result"><div class="demo-flex"><div class="demo-box">1</div><div class="demo-box">2</div><div class="demo-box">3</div></div></div></section>
+<section class="card lesson"><div><h2>CSS Grid</h2><p>Grid je koristan za mreže s redovima i stupcima.</p><pre><code>.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}</code></pre></div><div class="result"><div class="demo-grid"><div class="demo-box">A</div><div class="demo-box">B</div><div class="demo-box">C</div><div class="demo-box">D</div><div class="demo-box">E</div><div class="demo-box">F</div></div></div></section>
+<section class="card lesson"><div><h2>Responsive dizajn</h2><p>Media query omogućuje drugačiji CSS na manjim zaslonima.</p><pre><code>@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}</code></pre></div><div><p class="warning">Ovo je važno jer se web stranice danas često pregledavaju na mobitelima.</p></div></section>
+
+</main>
+<script src="script.js"></script>
+</body>
+</html>
